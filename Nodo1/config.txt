@@ -1,0 +1,3 @@
+localhost:31012
+localhost:31013
+localhost:31014
